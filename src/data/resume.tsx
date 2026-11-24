@@ -250,6 +250,38 @@ export const DATA = {
       video: "",
     },
     {
+      title: "Rev AI",
+      href: "https://github.com/samchinmaya/rev-ai",
+      dates: "Nov 2026",
+      month: "2026-11",
+      active: true,
+      description:
+        "A macOS app that lives as a Dynamic Island around the notch and in the menu bar, and runs git and GitHub tasks from plain-English prompts. Ask it to \"commit my changes with a good message and push\" or \"rebase on main\", and each command it runs shows up as a card with its output.\n\n" +
+        "- **Assistant:** an AI agent with exactly two tools, `git` and `gh`. Each call runs one command with `execFile` (no shell) in the selected repo\n" +
+        "- **Approval for risky commands:** force pushes, hard resets, rebases, merges and deletes pause for Approve / Deny; pushes to main, amends and PR comments ask first too; interactive flags and changes to `gh auth`, secrets and keys are never allowed\n" +
+        "- **Pull requests:** open PRs in the current repo with review state, checks and conflicts, your PRs across GitHub, and PRs waiting for your review. Check out, send to the assistant or merge, and the Merge button only appears where you have write access\n" +
+        "- **Inbox:** GitHub notifications with an unread count in the menu bar; the island peeks out with the newest one, shows a spinner while the assistant works and turns orange when a command needs approval\n" +
+        "- **Providers:** uses your Claude plan through the Claude Code CLI with Rev's `git`/`gh` tools served over a local MCP server, or an OpenRouter, Groq or Anthropic API key stored encrypted in the macOS keychain\n" +
+        "- **Design:** a compact Apple-style window that morphs open from the island with ⌘⇧Space, can be resized by dragging and remembers its size\n" +
+        "- **Widget:** a native SwiftUI WidgetKit widget for the desktop and Notification Center showing PRs to review, your open PRs and unread notifications\n" +
+        "- **Shipping:** 13 tests covering the risk rules, providers, PRs and inbox, and a .dmg build with electron-builder",
+      technologies: ["Electron", "JavaScript", "Node.js", "Claude API", "MCP", "GitHub CLI", "Swift", "WidgetKit"],
+      links: [
+        {
+          type: "Source",
+          href: "https://github.com/samchinmaya/rev-ai",
+          icon: <Icons.github className="size-3" />,
+        },
+        {
+          type: "Widget",
+          href: "https://github.com/samchinmaya/rev-ai-widget",
+          icon: <Icons.github className="size-3" />,
+        },
+      ],
+      image: "",
+      video: "",
+    },
+    {
       title: "n8n Clone",
       href: "https://github.com/samchinmaya/n8n",
       dates: "In progress · Oct 2026",
