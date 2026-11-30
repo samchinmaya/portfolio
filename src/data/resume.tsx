@@ -57,8 +57,8 @@ export const DATA = {
   summary:
     "I build backend systems and I am working toward quantitative development through C++, probability, algorithms, and careful systems engineering. I learn by rebuilding real products from scratch, which has taught me authentication, data modelling, file uploads, and API design. Right now I am building an [n8n clone](https://github.com/samchinmaya/n8n) with Bun, Elysia, PostgreSQL, and Drizzle ORM, and I recently shipped [комп](https://samchinmaya.github.io/komp), a Rust CLI and MCP server that shrinks logs before Claude reads them. I also contribute to open source: I have had {{mergedPRs}} pull requests merged into [Mifos X](https://github.com/openMF/web-app), its new [React app](https://github.com/openMF/mifos-x-web-app-react), its [AI self-service server](https://github.com/openMF/mcp-mifosx-self-service) and [self-service plugin](https://github.com/openMF/selfservice-plugin), and [Apache Fineract](https://github.com/apache/fineract), the open-source core banking stack. I am looking for opportunities to learn from and contribute to a team.",
   // Used in the summary when GitHub can't be reached; normally the live count replaces it.
-  mergedPRsFallback: 103,
-  mergedPRsByMonthFallback: { "2026-10": 81, "2026-11": 22 } as Record<string, number>,
+  mergedPRsFallback: 112,
+  mergedPRsByMonthFallback: { "2026-10": 81, "2026-11": 31 } as Record<string, number>,
   // Dated work shown on the year dial. Merged pull request counts are added per month.
   yearEvents: {
     "2026-02": [
@@ -168,7 +168,7 @@ export const DATA = {
       org: "openMF",
       href: "https://github.com/openMF/web-app/pulls?q=is%3Apr+author%3Asamchinmaya+is%3Amerged",
       summary:
-        "Angular front end of Mifos X, an open-source core banking platform for microfinance. Fixed repayments not being recorded from the collection sheet, fixed deposits activating without debiting the linked savings account, group loan (GLIM) and group savings (GSIM) applications creating broken or duplicate accounts, loan product edits that silently changed how installments are rounded, standing instructions that could not be deleted, savings charges that could not be paid, loan charge-offs and recurring deposit premature closures that always failed, forms starting on the computer date instead of the business date, charges deleted when editing a savings application, duplicate loans and savings accounts on double-click, and dates breaking in Safari.",
+        "Angular front end of Mifos X, an open-source core banking platform for microfinance. Fixed repayments not being recorded from the collection sheet, fixed deposits activating without debiting the linked savings account, group loan (GLIM) and group savings (GSIM) applications creating broken or duplicate accounts, loan product edits that silently changed how installments are rounded, standing instructions that could not be deleted, savings charges that could not be paid, loan charge-offs and recurring deposit premature closures that always failed, forms starting on the computer date instead of the business date, Buy Now Pay Later and credit card EMI loan products that the guided wizard could not create, a share account Delete action that always failed, charges deleted when editing a savings application, duplicate loans and savings accounts on double-click, and dates breaking in Safari.",
       technologies: ["Angular", "TypeScript", "RxJS"],
     },
     {
@@ -195,7 +195,7 @@ export const DATA = {
       org: "openMF",
       href: "https://github.com/openMF/selfservice-plugin/pulls?q=is%3Apr+author%3Asamchinmaya+is%3Amerged",
       summary:
-        "Fineract plugin behind the Mifos X mobile and online banking apps. Added self-service endpoints for loan guarantors, stopped a customer from moving a savings application to another client or a group, kept a beneficiary's transfer limit when it is renamed, fixed external beneficiaries that lost their IBAN or phone number or were saved where the customer could never see them, fixed mobile registration failing when a customer gave a middle name, applied the loan product's limits to the public loan simulation, and made withdrawing a savings application actually withdraw it before telling the customer it was done. The maintainers have deployed my contributions behind the live [Mifos online banking](https://online-banking.mifos.community) app.",
+        "Fineract plugin behind the Mifos X mobile and online banking apps. Added self-service endpoints for loan guarantors, stopped a customer from moving a savings application to another client or a group, kept a beneficiary's transfer limit when it is renamed, checked the beneficiary and daily transfer limits again when a transfer is confirmed and approved, fixed external beneficiaries that lost their IBAN or phone number or were saved where the customer could never see them, fixed mobile registration failing when a customer gave a middle name, applied the loan product's limits to the public loan simulation, and made withdrawing a savings application actually withdraw it before telling the customer it was done. The maintainers have deployed my contributions behind the live [Mifos online banking](https://online-banking.mifos.community) app.",
       technologies: ["Java", "Spring Boot", "Fineract"],
     },
     {
@@ -204,7 +204,7 @@ export const DATA = {
       org: "apache",
       href: "https://github.com/apache/fineract/pulls?q=is%3Apr+author%3Asamchinmaya+is%3Amerged",
       summary:
-        "Java back end behind Mifos X, an Apache Software Foundation project. Fixed collection sheet repayments that were silently not saved, withdrawal fees not reversing when a savings withdrawal is undone, recovery totals lagging a payment behind, attendance for center meetings, webhook creation, client collateral listing, client API responses, and a loan product external ID change that wiped the product's accounting mappings. Seven of these fixes ship in the Apache Fineract 1.16.0 release.",
+        "Java back end behind Mifos X, an Apache Software Foundation project. Fixed collection sheet repayments that were silently not saved, withdrawal fees and interest accruals not reversing when a savings transaction is undone, share product updates that dropped the issued shares or could not add charges, recurring deposit updates that lost the deposit frequency, recovery totals lagging a payment behind, attendance for center meetings, webhook creation, client collateral listing, client API responses, and a loan product external ID change that wiped the product's accounting mappings. Also converted the group, center, collateral and fund APIs to return typed objects. Seven of these fixes ship in the Apache Fineract 1.16.0 release.",
       technologies: ["Java", "Spring Boot", "PostgreSQL"],
     },
   ],
