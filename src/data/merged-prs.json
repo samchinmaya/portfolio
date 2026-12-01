@@ -1,0 +1,900 @@
+{
+  "prs": [
+    {
+      "org": "apache",
+      "repo": "apache/fineract",
+      "number": 6888,
+      "title": "FINERACT-3210: Allow adding charges to an existing share product",
+      "url": "https://github.com/apache/fineract/pull/6888",
+      "mergedAt": "2026-11-28T23:09:14Z"
+    },
+    {
+      "org": "apache",
+      "repo": "apache/fineract",
+      "number": 6881,
+      "title": "FINERACT-3207: Keep the deposit frequency when a recurring deposit update leaves it out",
+      "url": "https://github.com/apache/fineract/pull/6881",
+      "mergedAt": "2026-11-28T20:32:20Z"
+    },
+    {
+      "org": "apache",
+      "repo": "apache/fineract",
+      "number": 6848,
+      "title": "FINERACT-3182: Return typed objects from group, center, collateral and fund API resources",
+      "url": "https://github.com/apache/fineract/pull/6848",
+      "mergedAt": "2026-11-28T12:41:13Z"
+    },
+    {
+      "org": "apache",
+      "repo": "apache/fineract",
+      "number": 6736,
+      "title": "FINERACT-2994: Reverse savings accruals when a transaction is undone",
+      "url": "https://github.com/apache/fineract/pull/6736",
+      "mergedAt": "2026-11-27T00:16:57Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4341,
+      "title": "WEB-1520: Default the interest refund types to an empty list for new loan products",
+      "url": "https://github.com/openMF/web-app/pull/4341",
+      "mergedAt": "2026-11-26T20:59:34Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/selfservice-plugin",
+      "number": 258,
+      "title": "MX-645: Check the beneficiary and daily transfer limits on confirm and approval",
+      "url": "https://github.com/openMF/selfservice-plugin/pull/258",
+      "mergedAt": "2026-11-26T17:49:06Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4342,
+      "title": "WEB-1521: Remove the share account Delete action that Fineract does not support",
+      "url": "https://github.com/openMF/web-app/pull/4342",
+      "mergedAt": "2026-11-26T16:34:17Z"
+    },
+    {
+      "org": "apache",
+      "repo": "apache/fineract",
+      "number": 6889,
+      "title": "FINERACT-3211: Keep the issued shares when a share product update leaves them out",
+      "url": "https://github.com/apache/fineract/pull/6889",
+      "mergedAt": "2026-11-26T10:56:45Z"
+    },
+    {
+      "org": "apache",
+      "repo": "apache/fineract",
+      "number": 7040,
+      "title": "FINERACT-643: Fix JournalEntryReadPlatformServiceImplTest after the entrySource parameter",
+      "url": "https://github.com/apache/fineract/pull/7040",
+      "mergedAt": "2026-11-25T09:23:56Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/selfservice-plugin",
+      "number": 251,
+      "title": "MX-608: Apply the loan product's limits to the public loan simulation",
+      "url": "https://github.com/openMF/selfservice-plugin/pull/251",
+      "mergedAt": "2026-11-22T02:34:33Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/mcp-mifosx-self-service",
+      "number": 68,
+      "title": "MX-600: Refuse every capture path when MIFOSX_CAPTURE_DIR is not set",
+      "url": "https://github.com/openMF/mcp-mifosx-self-service/pull/68",
+      "mergedAt": "2026-11-20T20:44:03Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4268,
+      "title": "WEB-1441: Start a client charge payment on the business date",
+      "url": "https://github.com/openMF/web-app/pull/4268",
+      "mergedAt": "2026-11-20T16:43:54Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4270,
+      "title": "WEB-1447: Show day counts and the number of repayments without decimals",
+      "url": "https://github.com/openMF/web-app/pull/4270",
+      "mergedAt": "2026-11-20T15:35:23Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4184,
+      "title": "WEB-1368: Offer the loan products on the GLIM application",
+      "url": "https://github.com/openMF/web-app/pull/4184",
+      "mergedAt": "2026-11-20T12:20:05Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/selfservice-plugin",
+      "number": 252,
+      "title": "MX-609: Bind one value per placeholder when matching a client at registration",
+      "url": "https://github.com/openMF/selfservice-plugin/pull/252",
+      "mergedAt": "2026-11-18T14:48:32Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/selfservice-plugin",
+      "number": 253,
+      "title": "MX-610: Withdraw a savings application before telling the customer it was withdrawn",
+      "url": "https://github.com/openMF/selfservice-plugin/pull/253",
+      "mergedAt": "2026-11-18T14:46:58Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4195,
+      "title": "WEB-1376: Start the collection sheets on the business date",
+      "url": "https://github.com/openMF/web-app/pull/4195",
+      "mergedAt": "2026-11-07T06:11:33Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4194,
+      "title": "WEB-1375: Start a new savings application on the business date",
+      "url": "https://github.com/openMF/web-app/pull/4194",
+      "mergedAt": "2026-11-07T05:57:32Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/mcp-mifosx-self-service",
+      "number": 66,
+      "title": "MX-523: Withdraw a loan application with today's date, and only while it waits for approval",
+      "url": "https://github.com/openMF/mcp-mifosx-self-service/pull/66",
+      "mergedAt": "2026-11-07T05:34:55Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/mcp-mifosx-self-service",
+      "number": 65,
+      "title": "MX-514: Use the plugin's guarantor endpoints with typed fields, and confirm a savings guarantee before adding it",
+      "url": "https://github.com/openMF/mcp-mifosx-self-service/pull/65",
+      "mergedAt": "2026-11-07T05:34:03Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4197,
+      "title": "WEB-1378: Start recurring deposit closure on the business date",
+      "url": "https://github.com/openMF/web-app/pull/4197",
+      "mergedAt": "2026-11-07T05:02:58Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4183,
+      "title": "WEB-1367: Show the group on the loan preview so group loan applications can be submitted",
+      "url": "https://github.com/openMF/web-app/pull/4183",
+      "mergedAt": "2026-11-07T05:01:53Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4196,
+      "title": "WEB-1377: Start center activation on the business date",
+      "url": "https://github.com/openMF/web-app/pull/4196",
+      "mergedAt": "2026-11-07T04:51:44Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4198,
+      "title": "WEB-1379: Activate fixed deposits through the fixed deposit endpoint",
+      "url": "https://github.com/openMF/web-app/pull/4198",
+      "mergedAt": "2026-11-07T04:44:53Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4226,
+      "title": "WEB-1399: Keep Installment in multiples of empty when editing a loan product without one",
+      "url": "https://github.com/openMF/web-app/pull/4226",
+      "mergedAt": "2026-11-01T17:43:18Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/mcp-mifosx-self-service",
+      "number": 64,
+      "title": "MX-512: Check loan applications against the bank's template, show the schedule and confirm before submitting",
+      "url": "https://github.com/openMF/mcp-mifosx-self-service/pull/64",
+      "mergedAt": "2026-11-01T03:03:51Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/mcp-mifosx-self-service",
+      "number": 63,
+      "title": "MX-510: Add beneficiaries with typed fields in two steps, and keep the transfer limit on a rename",
+      "url": "https://github.com/openMF/mcp-mifosx-self-service/pull/63",
+      "mergedAt": "2026-11-01T03:00:25Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/mcp-mifosx-self-service",
+      "number": 62,
+      "title": "MX-511: Check savings applications against the bank's template and confirm before submitting",
+      "url": "https://github.com/openMF/mcp-mifosx-self-service/pull/62",
+      "mergedAt": "2026-11-01T02:58:14Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/mcp-mifosx-self-service",
+      "number": 61,
+      "title": "MX-513: Return readable bank errors instead of the raw response",
+      "url": "https://github.com/openMF/mcp-mifosx-self-service/pull/61",
+      "mergedAt": "2026-11-01T02:54:23Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/mcp-mifosx-self-service",
+      "number": 60,
+      "title": "MX-508: Add a security activity tool",
+      "url": "https://github.com/openMF/mcp-mifosx-self-service/pull/60",
+      "mergedAt": "2026-11-01T02:53:23Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/selfservice-plugin",
+      "number": 221,
+      "title": "MX-522: Keep the fields a beneficiary update does not send",
+      "url": "https://github.com/openMF/selfservice-plugin/pull/221",
+      "mergedAt": "2026-11-01T02:31:04Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/selfservice-plugin",
+      "number": 219,
+      "title": "MX-520: Check the client and refuse a group when a savings application is modified",
+      "url": "https://github.com/openMF/selfservice-plugin/pull/219",
+      "mergedAt": "2026-10-31T13:37:01Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/selfservice-plugin",
+      "number": 216,
+      "title": "MX-516: Reject beneficiary account types that do not match the payment type",
+      "url": "https://github.com/openMF/selfservice-plugin/pull/216",
+      "mergedAt": "2026-10-30T04:54:49Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/selfservice-plugin",
+      "number": 215,
+      "title": "MX-515: Store the IBAN or phone number of external beneficiaries",
+      "url": "https://github.com/openMF/selfservice-plugin/pull/215",
+      "mergedAt": "2026-10-30T04:53:44Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4210,
+      "title": "WEB-1387: Pay a savings charge from its detail page with the paycharge command",
+      "url": "https://github.com/openMF/web-app/pull/4210",
+      "mergedAt": "2026-10-29T20:57:40Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4211,
+      "title": "WEB-1388: Create one GSIM account per GSIM application and open it after submitting",
+      "url": "https://github.com/openMF/web-app/pull/4211",
+      "mergedAt": "2026-10-29T20:55:08Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4212,
+      "title": "WEB-1389: Open GSIM and GLIM member account actions under the group instead of a missing route",
+      "url": "https://github.com/openMF/web-app/pull/4212",
+      "mergedAt": "2026-10-29T20:51:34Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4213,
+      "title": "WEB-1390: Send the charge dates of a GSIM application",
+      "url": "https://github.com/openMF/web-app/pull/4213",
+      "mergedAt": "2026-10-29T20:48:03Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4214,
+      "title": "WEB-1391: Send the annual and monthly fee day when modifying a savings application",
+      "url": "https://github.com/openMF/web-app/pull/4214",
+      "mergedAt": "2026-10-29T20:46:35Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/selfservice-plugin",
+      "number": 213,
+      "title": "MX-502: Add self-service guarantor template, create, update and delete endpoints",
+      "url": "https://github.com/openMF/selfservice-plugin/pull/213",
+      "mergedAt": "2026-10-29T20:02:41Z"
+    },
+    {
+      "org": "apache",
+      "repo": "apache/fineract",
+      "number": 6732,
+      "title": "FINERACT-2991: Report a loan product external ID change as externalId",
+      "url": "https://github.com/apache/fineract/pull/6732",
+      "mergedAt": "2026-10-28T17:24:37Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/mcp-mifosx-self-service",
+      "number": 54,
+      "title": "MX-496: Add loan simulation tools",
+      "url": "https://github.com/openMF/mcp-mifosx-self-service/pull/54",
+      "mergedAt": "2026-10-28T17:13:48Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/mcp-mifosx-self-service",
+      "number": 55,
+      "title": "MX-494: Make transfers two steps: prepare, then confirm once",
+      "url": "https://github.com/openMF/mcp-mifosx-self-service/pull/55",
+      "mergedAt": "2026-10-28T16:59:08Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/mcp-mifosx-self-service",
+      "number": 56,
+      "title": "MX-495: Add share account tools and a two-step share application",
+      "url": "https://github.com/openMF/mcp-mifosx-self-service/pull/56",
+      "mergedAt": "2026-10-28T16:59:06Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4204,
+      "title": "WEB-1383: Delete standing instructions with PUT ?command=delete",
+      "url": "https://github.com/openMF/web-app/pull/4204",
+      "mergedAt": "2026-10-28T16:41:53Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/mcp-mifosx-self-service",
+      "number": 58,
+      "title": "MX-500: List every tool in the README and the workflow guide, and test that they match",
+      "url": "https://github.com/openMF/mcp-mifosx-self-service/pull/58",
+      "mergedAt": "2026-10-28T03:32:59Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/mcp-mifosx-self-service",
+      "number": 57,
+      "title": "MX-499: Add user details and pocket tools",
+      "url": "https://github.com/openMF/mcp-mifosx-self-service/pull/57",
+      "mergedAt": "2026-10-28T02:45:09Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/mcp-mifosx-self-service",
+      "number": 52,
+      "title": "MX-498: Add office (branch locator) tools",
+      "url": "https://github.com/openMF/mcp-mifosx-self-service/pull/52",
+      "mergedAt": "2026-10-26T06:15:33Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4185,
+      "title": "WEB-1369: Create one GLIM account per GLIM application",
+      "url": "https://github.com/openMF/web-app/pull/4185",
+      "mergedAt": "2026-10-26T01:34:58Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4187,
+      "title": "WEB-1371: Allocate and settle cashier cash on the business date",
+      "url": "https://github.com/openMF/web-app/pull/4187",
+      "mergedAt": "2026-10-26T01:32:49Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/mcp-mifosx-self-service",
+      "number": 49,
+      "title": "MX-501: Product details tools return the requested product instead of the whole list",
+      "url": "https://github.com/openMF/mcp-mifosx-self-service/pull/49",
+      "mergedAt": "2026-10-25T16:32:22Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/mcp-mifosx-self-service",
+      "number": 50,
+      "title": "MX-497: Add transfer fee and transfer quote tools",
+      "url": "https://github.com/openMF/mcp-mifosx-self-service/pull/50",
+      "mergedAt": "2026-10-25T16:31:06Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/mcp-mifosx-self-service",
+      "number": 51,
+      "title": "ci: audit only the project requirements and drop end-of-life Python 3.10",
+      "url": "https://github.com/openMF/mcp-mifosx-self-service/pull/51",
+      "mergedAt": "2026-10-25T16:24:41Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/mcp-mifosx-self-service",
+      "number": 46,
+      "title": "fix: pin mcp below 2.0 and upgrade setuptools in CI so the build passes",
+      "url": "https://github.com/openMF/mcp-mifosx-self-service/pull/46",
+      "mergedAt": "2026-10-22T05:27:41Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/mcp-mifosx-self-service",
+      "number": 47,
+      "title": "MX-493: Keep the self-service login in the MCP server instead of passing passwords through tools",
+      "url": "https://github.com/openMF/mcp-mifosx-self-service/pull/47",
+      "mergedAt": "2026-10-22T05:26:30Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4160,
+      "title": "WEB-1345: Prefill the payment type when editing a transaction",
+      "url": "https://github.com/openMF/web-app/pull/4160",
+      "mergedAt": "2026-10-21T14:47:25Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4162,
+      "title": "WEB-1347: Keep the deposit period when modifying a recurring deposit application",
+      "url": "https://github.com/openMF/web-app/pull/4162",
+      "mergedAt": "2026-10-21T14:44:59Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4161,
+      "title": "WEB-1346: Send holiday dates with month names in the UI language",
+      "url": "https://github.com/openMF/web-app/pull/4161",
+      "mergedAt": "2026-10-21T14:36:05Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4151,
+      "title": "WEB-1340: Show the saved day of the month when editing a standing instruction",
+      "url": "https://github.com/openMF/web-app/pull/4151",
+      "mergedAt": "2026-10-20T16:43:19Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4156,
+      "title": "WEB-1343: Show the saved day of the month on the standing instruction view",
+      "url": "https://github.com/openMF/web-app/pull/4156",
+      "mergedAt": "2026-10-19T20:16:31Z"
+    },
+    {
+      "org": "apache",
+      "repo": "apache/fineract",
+      "number": 6684,
+      "title": "FINERACT-2966: Count the latest recovery payment in totalRecovered",
+      "url": "https://github.com/apache/fineract/pull/6684",
+      "mergedAt": "2026-10-19T08:32:43Z"
+    },
+    {
+      "org": "apache",
+      "repo": "apache/fineract",
+      "number": 6661,
+      "title": "FINERACT-2952: Reverse the withdrawal fee when a savings withdrawal is undone or adjusted",
+      "url": "https://github.com/apache/fineract/pull/6661",
+      "mergedAt": "2026-10-19T08:32:28Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4150,
+      "title": "WEB-1339: Start a recurring deposit with the amount due",
+      "url": "https://github.com/openMF/web-app/pull/4150",
+      "mergedAt": "2026-10-19T01:38:48Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4147,
+      "title": "WEB-1336: Send Charge-Off without a reason when none is selected",
+      "url": "https://github.com/openMF/web-app/pull/4147",
+      "mergedAt": "2026-10-18T03:25:33Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4148,
+      "title": "WEB-1337: Ask how to pay out a recurring deposit on premature close",
+      "url": "https://github.com/openMF/web-app/pull/4148",
+      "mergedAt": "2026-10-18T03:24:40Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/mifos-x-web-app-react",
+      "number": 214,
+      "title": "MXWAR-201: Disburse the loan from the Disburse page",
+      "url": "https://github.com/openMF/mifos-x-web-app-react/pull/214",
+      "mergedAt": "2026-10-15T14:04:37Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/mifos-x-web-app-react",
+      "number": 215,
+      "title": "MXWAR-203: Undo the loan approval and disbursal from their pages",
+      "url": "https://github.com/openMF/mifos-x-web-app-react/pull/215",
+      "mergedAt": "2026-10-15T13:57:53Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/mifos-x-web-app-react",
+      "number": 216,
+      "title": "MXWAR-204: Make savings deposits and withdrawals from their page",
+      "url": "https://github.com/openMF/mifos-x-web-app-react/pull/216",
+      "mergedAt": "2026-10-15T13:56:37Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/mifos-x-web-app-react",
+      "number": 217,
+      "title": "MXWAR-205: Approve, reject, undo approval and activate savings accounts from their pages",
+      "url": "https://github.com/openMF/mifos-x-web-app-react/pull/217",
+      "mergedAt": "2026-10-15T13:34:36Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/mifos-x-web-app-react",
+      "number": 218,
+      "title": "MXWAR-206: Prepay and foreclose a loan from their pages",
+      "url": "https://github.com/openMF/mifos-x-web-app-react/pull/218",
+      "mergedAt": "2026-10-15T13:32:37Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/mifos-x-web-app-react",
+      "number": 219,
+      "title": "MXWAR-207: Write off, charge off and waive interest on a loan from their pages",
+      "url": "https://github.com/openMF/mifos-x-web-app-react/pull/219",
+      "mergedAt": "2026-10-15T13:30:58Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/mifos-x-web-app-react",
+      "number": 204,
+      "title": "MXWAR-189: Make loan repayments and related transactions submittable with the right command",
+      "url": "https://github.com/openMF/mifos-x-web-app-react/pull/204",
+      "mergedAt": "2026-10-15T13:20:08Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/mifos-x-web-app-react",
+      "number": 213,
+      "title": "MXWAR-200: Approve the loan from the Approve page",
+      "url": "https://github.com/openMF/mifos-x-web-app-react/pull/213",
+      "mergedAt": "2026-10-15T13:18:36Z"
+    },
+    {
+      "org": "apache",
+      "repo": "apache/fineract",
+      "number": 6644,
+      "title": "FINERACT-2944: Create the loan repayments of a saved individual collection sheet",
+      "url": "https://github.com/apache/fineract/pull/6644",
+      "mergedAt": "2026-10-14T06:58:50Z"
+    },
+    {
+      "org": "apache",
+      "repo": "apache/fineract",
+      "number": 6632,
+      "title": "FINERACT-2933: List a client's collaterals when no loan product is given",
+      "url": "https://github.com/apache/fineract/pull/6632",
+      "mergedAt": "2026-10-13T14:39:40Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4129,
+      "title": "WEB-1327: Fix loan total due and payments in the individual collection sheet",
+      "url": "https://github.com/openMF/web-app/pull/4129",
+      "mergedAt": "2026-10-13T14:17:53Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4128,
+      "title": "WEB-1326: Require a client picked from the list for an existing-client guarantor",
+      "url": "https://github.com/openMF/web-app/pull/4128",
+      "mergedAt": "2026-10-13T14:16:47Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4127,
+      "title": "WEB-1325: Require a staff member before Assign Staff can be submitted",
+      "url": "https://github.com/openMF/web-app/pull/4127",
+      "mergedAt": "2026-10-13T14:15:52Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4126,
+      "title": "WEB-1324: Load the loan for Add Interest Pause so the page survives a reload",
+      "url": "https://github.com/openMF/web-app/pull/4126",
+      "mergedAt": "2026-10-13T14:14:20Z"
+    },
+    {
+      "org": "apache",
+      "repo": "apache/fineract",
+      "number": 6628,
+      "title": "FINERACT-2917: Document the attendance list of the update attendance request",
+      "url": "https://github.com/apache/fineract/pull/6628",
+      "mergedAt": "2026-10-13T13:15:32Z"
+    },
+    {
+      "org": "apache",
+      "repo": "apache/fineract",
+      "number": 6630,
+      "title": "FINERACT-2931: Fix creating a Web hook whose Payload URL doesn't end with \"/\"",
+      "url": "https://github.com/apache/fineract/pull/6630",
+      "mergedAt": "2026-10-13T13:09:41Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4124,
+      "title": "WEB-1322: Show the charges table for a loan without charges",
+      "url": "https://github.com/openMF/web-app/pull/4124",
+      "mergedAt": "2026-10-13T01:41:37Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4123,
+      "title": "WEB-1321: Show the business date in the footer in Safari",
+      "url": "https://github.com/openMF/web-app/pull/4123",
+      "mergedAt": "2026-10-13T01:40:33Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4122,
+      "title": "WEB-1320: Fix Post Interest As On for savings accounts",
+      "url": "https://github.com/openMF/web-app/pull/4122",
+      "mergedAt": "2026-10-13T01:39:19Z"
+    },
+    {
+      "org": "apache",
+      "repo": "apache/fineract",
+      "number": 6627,
+      "title": "FINERACT-2917: Fix updating attendance on existing meetings",
+      "url": "https://github.com/apache/fineract/pull/6627",
+      "mergedAt": "2026-10-12T15:28:44Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4118,
+      "title": "WEB-1311: Fix saving attendance for groups and centers",
+      "url": "https://github.com/openMF/web-app/pull/4118",
+      "mergedAt": "2026-10-12T13:22:34Z"
+    },
+    {
+      "org": "apache",
+      "repo": "apache/fineract",
+      "number": 6621,
+      "title": "FINERACT-2911: Fix recording attendance for center meetings",
+      "url": "https://github.com/apache/fineract/pull/6621",
+      "mergedAt": "2026-10-11T17:23:09Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4108,
+      "title": "WEB-1306: Ignore the SECURITY.md scaffold document in Prettier and Git",
+      "url": "https://github.com/openMF/web-app/pull/4108",
+      "mergedAt": "2026-10-10T20:39:44Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4104,
+      "title": "WEB-1305: Fix loan application date, principal and error message values",
+      "url": "https://github.com/openMF/web-app/pull/4104",
+      "mergedAt": "2026-10-09T07:34:00Z"
+    },
+    {
+      "org": "apache",
+      "repo": "apache/fineract",
+      "number": 6603,
+      "title": "FINERACT-2907: Return clientNonPersonDetails from GET /clients/{clientId}",
+      "url": "https://github.com/apache/fineract/pull/6603",
+      "mergedAt": "2026-10-09T02:15:46Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4103,
+      "title": "WEB-1303: Fix Edit Meeting for weekly meetings and future start dates",
+      "url": "https://github.com/openMF/web-app/pull/4103",
+      "mergedAt": "2026-10-08T16:25:02Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4102,
+      "title": "WEB-1302: Keep the maximum deposit term unit when editing deposit products",
+      "url": "https://github.com/openMF/web-app/pull/4102",
+      "mergedAt": "2026-10-08T16:23:51Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4101,
+      "title": "WEB-1301: Read saved dates with parseDate when editing deposit and share accounts",
+      "url": "https://github.com/openMF/web-app/pull/4101",
+      "mergedAt": "2026-10-08T16:22:28Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4099,
+      "title": "WEB-1300: Load the saved decimal places when editing deposit and share products",
+      "url": "https://github.com/openMF/web-app/pull/4099",
+      "mergedAt": "2026-10-08T16:21:38Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4098,
+      "title": "WEB-1299: Fix Edit Meeting Schedule for groups and centers",
+      "url": "https://github.com/openMF/web-app/pull/4098",
+      "mergedAt": "2026-10-08T16:12:15Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4088,
+      "title": "WEB-1296: Read Fineract dates with parseDate on the setup screens",
+      "url": "https://github.com/openMF/web-app/pull/4088",
+      "mergedAt": "2026-10-07T15:00:13Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4087,
+      "title": "WEB-1295: Read Fineract dates with parseDate so they work in Safari",
+      "url": "https://github.com/openMF/web-app/pull/4087",
+      "mergedAt": "2026-10-07T04:31:34Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4076,
+      "title": "WEB-1282: Show the office details inside the General tab card",
+      "url": "https://github.com/openMF/web-app/pull/4076",
+      "mergedAt": "2026-10-07T04:13:55Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4077,
+      "title": "WEB-1283: Don't alert when the office plugin endpoints are absent",
+      "url": "https://github.com/openMF/web-app/pull/4077",
+      "mergedAt": "2026-10-07T04:08:34Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4086,
+      "title": "WEB-1294: Show the saved date in Edit Center and Edit Configuration",
+      "url": "https://github.com/openMF/web-app/pull/4086",
+      "mergedAt": "2026-10-07T04:04:04Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4085,
+      "title": "WEB-1293: Allow letters in Account Number and Cheque payment details",
+      "url": "https://github.com/openMF/web-app/pull/4085",
+      "mergedAt": "2026-10-07T04:01:48Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4083,
+      "title": "WEB-1290: Prevent duplicate loan and savings accounts on double-click",
+      "url": "https://github.com/openMF/web-app/pull/4083",
+      "mergedAt": "2026-10-07T03:58:24Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4082,
+      "title": "WEB-1289: Send the exact-days partial period setting for loan accounts",
+      "url": "https://github.com/openMF/web-app/pull/4082",
+      "mergedAt": "2026-10-07T03:05:46Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4081,
+      "title": "WEB-1288: Keep the charges when a savings application is modified",
+      "url": "https://github.com/openMF/web-app/pull/4081",
+      "mergedAt": "2026-10-07T03:03:20Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4080,
+      "title": "WEB-1287: Save Edit Center through the centers endpoint",
+      "url": "https://github.com/openMF/web-app/pull/4080",
+      "mergedAt": "2026-10-07T02:50:43Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4079,
+      "title": "WEB-1286: Save the new name when a center is renamed",
+      "url": "https://github.com/openMF/web-app/pull/4079",
+      "mergedAt": "2026-10-07T02:45:39Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4068,
+      "title": "WEB-1273: Fix the sidenav steps of the Home Screen Tour",
+      "url": "https://github.com/openMF/web-app/pull/4068",
+      "mergedAt": "2026-10-06T06:58:50Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4069,
+      "title": "WEB-1274: Fix the Home step of the Home Screen Tour without the global dashboard",
+      "url": "https://github.com/openMF/web-app/pull/4069",
+      "mergedAt": "2026-10-06T06:57:37Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4070,
+      "title": "WEB-1275: Prevent duplicate clients when Submit is clicked twice",
+      "url": "https://github.com/openMF/web-app/pull/4070",
+      "mergedAt": "2026-10-06T06:56:10Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4073,
+      "title": "WEB-1280: Allow resubmitting a journal entry after the server rejects it",
+      "url": "https://github.com/openMF/web-app/pull/4073",
+      "mergedAt": "2026-10-06T06:52:34Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4075,
+      "title": "WEB-1281: Fix opening an office from Manage Offices",
+      "url": "https://github.com/openMF/web-app/pull/4075",
+      "mergedAt": "2026-10-06T06:47:52Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4066,
+      "title": "WEB-1219: Fix the toolbar steps of the Home Screen Tour",
+      "url": "https://github.com/openMF/web-app/pull/4066",
+      "mergedAt": "2026-10-05T07:52:34Z"
+    }
+  ]
+}

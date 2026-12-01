@@ -6,6 +6,7 @@ import { DATA } from "@/data/resume";
 import Markdown from "react-markdown";
 import { ContributionHeatmap } from "@/components/contribution-heatmap";
 import { getContributions, getMergedPRs, getOpenPRs, getRecentCommits } from "@/lib/github";
+import mergedSnapshot from "@/data/merged-prs.json";
 import { AutoSlider } from "@/components/auto-slider";
 import ContactSection from "@/components/section/contact-section";
 import OpenSourceSection from "@/components/section/open-source-section";
@@ -21,20 +22,22 @@ import { ArrowDownRight, ArrowUpRight } from "lucide-react";
 const BLUR_FADE_DELAY = 0.04;
 
 export default async function Page() {
-  const [contributions, prs, openPRs, n8nCommits] = await Promise.all([
+  const [contributions, livePRs, openPRs, n8nCommits] = await Promise.all([
     getContributions(),
     getMergedPRs(),
     getOpenPRs(),
     getRecentCommits("samchinmaya/n8n"),
   ]);
+  // When GitHub can't be reached, use the snapshot the update-merged-prs workflow commits.
+  const prs = livePRs ?? mergedSnapshot.prs;
 
-  // The summary's merged PR count comes from GitHub (the repos listed under open source).
+  // The summary's merged PR count covers the repos listed under open source.
   const listedRepos = new Set<string>(DATA.openSource.map((project) => project.repo));
-  const mergedCount = prs ? prs.filter((pr) => listedRepos.has(pr.repo)).length : DATA.mergedPRsFallback;
+  const mergedCount = prs.filter((pr) => listedRepos.has(pr.repo)).length;
   const summary = DATA.summary.replace("{{mergedPRs}}", String(mergedCount));
 
-  const mergedByMonth: Record<string, number> = prs ? {} : DATA.mergedPRsByMonthFallback;
-  prs?.filter((pr) => listedRepos.has(pr.repo)).forEach((pr) => {
+  const mergedByMonth: Record<string, number> = {};
+  prs.filter((pr) => listedRepos.has(pr.repo)).forEach((pr) => {
     const month = pr.mergedAt.slice(0, 7);
     mergedByMonth[month] = (mergedByMonth[month] ?? 0) + 1;
   });

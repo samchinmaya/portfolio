@@ -1,0 +1,181 @@
+%-------------------------------------------------------------------------------
+% Chinmaya Samantara — resume
+% Layout based on Jake Gutierrez's resume template (MIT): github.com/jakegut/resume
+% Build:  tectonic resume.tex   (or upload to Overleaf)
+%-------------------------------------------------------------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+% Make the PDF text machine-readable for applicant tracking systems (pdfTeX only).
+\ifdefined\pdfgentounicode
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Section headings: small caps with a rule underneath
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+%-------------------------------------------------------------------------------
+% Commands
+%-------------------------------------------------------------------------------
+\newcommand{\resumeItem}[1]{\item\small{{#1 \vspace{-2pt}}}}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------------------------------------------
+\begin{document}
+
+\begin{center}
+    {\Huge \textbf{Chinmaya Samantara}} \\ \vspace{1pt}
+    \small +91-8800229558 $|$ \href{mailto:chinmayasamantara804@gmail.com}{\underline{chinmayasamantara804@gmail.com}} \\
+    \href{https://github.com/samchinmaya}{\underline{github.com/samchinmaya}} $|$
+    \href{https://linkedin.com/in/chinmaya-samantara-313b56303}{\underline{linkedin.com/in/chinmaya-samantara-313b56303}} $|$
+    \href{https://samchinmaya.vercel.app}{\underline{samchinmaya.vercel.app}}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Summary}
+\small{Backend engineer with 8 months of experience building REST APIs with Node.js, TypeScript, MongoDB and PostgreSQL. Open-source contributor with 112 merged PRs across Mifos X and Apache Fineract.}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {100xDevs}{Feb 2026 -- Present}
+      {Backend Engineer}{Remote}
+      \resumeItemListStart
+        \resumeItem{Built \textbf{REST APIs} with Node.js, Express and TypeScript, including input validation and error handling}
+        \resumeItem{Designed \textbf{MongoDB} schemas with Mongoose, using embedding, references and indexes for frequent queries}
+        \resumeItem{Added \textbf{JWT} authentication and authorization middleware to protect private endpoints}
+        \resumeItem{Built \textbf{Multer} file uploads that validate file type and size before cloud storage}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+  \resumeSubHeadingListStart
+    \resumeProjectHeading
+      {\textbf{komp} $|$ \emph{Rust, MCP, Kubernetes, Next.js}}{\href{https://samchinmaya.github.io/komp}{\underline{Website}} $|$ \href{https://github.com/samchinmaya/komp}{\underline{GitHub}} $|$ \emph{Nov 2026}}
+      \resumeItemListStart
+        \resumeItem{Built a Rust CLI and \textbf{MCP} server that compresses application and Kubernetes logs before Claude reads them}
+        \resumeItem{Cut a 2,001-line Go outage log from $\sim$75,958 to $\sim$344 tokens while keeping key errors and time ranges}
+        \resumeItem{Groups repeated lines with \textbf{Drain}-style template mining across Docker, containerd, nginx and Apache logs}
+        \resumeItem{Refuses non-log and binary input, and redacts secrets and personal data locally before Claude sees the summary}
+        \resumeItem{Benchmarked on Apple M5: 27 ms and 15.8 MB for 2,001 lines, 632 ms and 131.5 MB for 100,050 lines}
+        \resumeItem{Shipped 59 tests, \textbf{CI} on 3 operating systems, strict lint checks and release binaries for 5 platforms}
+        \resumeItem{Built the \textbf{Next.js} website with a replay of a real run, scroll-driven animations and benchmark charts}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{n8n Clone} $|$ \emph{TypeScript, Bun, Elysia, PostgreSQL, Drizzle ORM}}{\href{https://github.com/samchinmaya/n8n}{\underline{GitHub}} $|$ \emph{In Progress}}
+      \resumeItemListStart
+        \resumeItem{Building a workflow automation platform inspired by n8n, with a PostgreSQL schema in Drizzle ORM}
+        \resumeItem{Built a \textbf{workflow engine} that follows graph edges, passes node output forward and stops loops}
+        \resumeItem{Built an \textbf{Elysia REST API} with Swagger docs to create and run workflows and save execution results}
+        \resumeItem{Added \textbf{webhook} triggers that use the request body as input, and \textbf{cron} schedules for active workflows}
+        \resumeItem{Added \textbf{better-auth} email/password login with cookie sessions and per-user workflow access}
+        \resumeItem{Validated workflows with \textbf{ArkType} before saving, and returned one consistent JSON error format}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------OPEN SOURCE-----------
+\section{Open Source}
+  \resumeSubHeadingListStart
+    \resumeProjectHeading
+      {\textbf{Mifos Online Banking} $|$ \emph{Self-Service Plugin, MCP Server}}{\href{https://online-banking.mifos.community/}{\underline{Demo}} $|$ \emph{Nov 2026}}
+      \resumeItemListStart
+        \resumeItem{My self-service contributions were deployed to the Mifos online banking demo}
+        \resumeItem{Merged \href{https://github.com/openMF/selfservice-plugin/pulls?q=is:pr+author:samchinmaya+is:merged}{\underline{9 plugin PRs}} for beneficiaries, transfer limits, guarantors, loan simulation limits and savings applications}
+        \resumeItem{Merged \href{https://github.com/openMF/mcp-mifosx-self-service/pulls?q=is:pr+author:samchinmaya+is:merged}{\underline{19 MCP server PRs}}, including two-step transfers, loan checks and clearer bank errors}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{Paradev} $|$ \emph{TypeScript, Electron, Bun}}{\href{https://github.com/ParadevAI/Paradev/pulls?q=is:pr+author:samchinmaya}{\underline{PRs}} $|$ \emph{Nov 2026}}
+      \resumeItemListStart
+        \resumeItem{Opened 3 PRs (in review) and traced failing Apple passkeys to a macOS launch rule; maintainers now track it}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------LEADERSHIP-----------
+\section{Leadership \& Code Review}
+  \resumeSubHeadingListStart
+    \resumeProjectHeading
+      {\textbf{Open-Source Code Reviewer} $|$ \emph{\href{https://github.com/apache/fineract}{\underline{Apache Fineract}}, \href{https://github.com/processing/p5.js-web-editor}{\underline{p5.js Web Editor}}}}{\href{https://samchinmaya.vercel.app/\#code-reviews}{\underline{All Reviews}} $|$ \emph{Sep 2026 -- Present}}
+      \resumeItemListStart
+        \resumeItem{\href{https://github.com/apache/fineract/pull/6936\#issuecomment-6902298534}{\underline{Fineract \#6936}}: flagged an ObjectMapper that skipped shared JSON settings; author adopted the shared one}
+        \resumeItem{\href{https://github.com/apache/fineract/pull/6478\#pullrequestreview-5562422574}{\underline{Fineract \#6478}}: restored the old query to prove the PostgreSQL regression test catches the bug}
+        \resumeItem{\href{https://github.com/apache/fineract/pull/6500\#pullrequestreview-5562187053}{\underline{Fineract \#6500}}: tested hold and release transactions to verify a savings running-balance fix}
+        \resumeItem{\href{https://github.com/processing/p5.js-web-editor/pull/4305\#pullrequestreview-5333412612}{\underline{p5.js Web Editor \#4305}}: traced a visibility dropdown bug to a reducer crash and suggested a test}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: JavaScript, TypeScript} \\
+     \textbf{Backend}{: Node.js, Bun, Express, Elysia, REST APIs, JWT, middleware, error handling} \\
+     \textbf{Databases}{: MongoDB, PostgreSQL, Mongoose, Drizzle ORM, schema design, indexing} \\
+     \textbf{Tools}{: Git, GitHub, Postman, Cloudinary, Render, VS Code}
+    }}
+ \end{itemize}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Birla Institute of Technology and Science (BITS), Pilani}{}
+      {Bachelor of Science in Computer Science}{Pursuing}
+  \resumeSubHeadingListEnd
+
+\end{document}

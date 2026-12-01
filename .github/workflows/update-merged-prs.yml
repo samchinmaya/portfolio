@@ -1,0 +1,56 @@
+# Keeps the merged pull request snapshot, the resume's PR counts and the resume PDF up to date.
+# When a PR is merged, the next run records its org and repo, updates the counts, rebuilds the PDF
+# and pushes to main, which Vercel then deploys.
+name: Update merged PRs
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-merged-prs
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Update the snapshot and the resume counts
+        id: update
+        run: node scripts/update-merged-prs.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Set up Tectonic
+        if: steps.update.outputs.resume_changed == 'true'
+        uses: wtfjoke/setup-tectonic@v3
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Build the resume PDF
+        if: steps.update.outputs.resume_changed == 'true'
+        run: |
+          tectonic resume/resume.tex --outdir resume
+          cp resume/resume.pdf public/Chinmaya_Samantara_Resume.pdf
+          rm resume/resume.pdf
+
+      - name: Commit and push
+        if: steps.update.outputs.changed == 'true'
+        env:
+          MESSAGE: ${{ steps.update.outputs.message }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/merged-prs.json resume/resume.tex public/Chinmaya_Samantara_Resume.pdf
+          git commit -m "$MESSAGE"
+          git push
