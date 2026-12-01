@@ -117,14 +117,14 @@
       \resumeItemListEnd
 
     \resumeProjectHeading
-      {\textbf{n8n Clone} $|$ \emph{TypeScript, Bun, Elysia, PostgreSQL, Drizzle ORM}}{\href{https://github.com/samchinmaya/n8n}{\underline{GitHub}} $|$ \emph{In Progress}}
+      {\textbf{n8n Clone} $|$ \emph{TypeScript, Bun, Elysia, PostgreSQL, Drizzle ORM, Turborepo}}{\href{https://github.com/samchinmaya/n8n}{\underline{GitHub}} $|$ \href{https://github.com/samchinmaya/n8n/releases/tag/v0.1.0}{\underline{v0.1.0}}}
       \resumeItemListStart
-        \resumeItem{Building a workflow automation platform inspired by n8n, with a PostgreSQL schema in Drizzle ORM}
+        \resumeItem{Built and released (\textbf{v0.1.0}) the backend of a workflow automation platform inspired by n8n}
         \resumeItem{Built a \textbf{workflow engine} that follows graph edges, passes node output forward and stops loops}
         \resumeItem{Built an \textbf{Elysia REST API} with Swagger docs to create and run workflows and save execution results}
-        \resumeItem{Added \textbf{webhook} triggers that use the request body as input, and \textbf{cron} schedules for active workflows}
+        \resumeItem{Added \textbf{webhook} triggers that pass the request body into the workflow, and \textbf{cron} schedules}
         \resumeItem{Added \textbf{better-auth} email/password login with cookie sessions and per-user workflow access}
-        \resumeItem{Validated workflows with \textbf{ArkType} before saving, and returned one consistent JSON error format}
+        \resumeItem{Validated workflows with \textbf{ArkType} on create and edit, and recovered runs stuck by a server restart}
       \resumeItemListEnd
   \resumeSubHeadingListEnd
 

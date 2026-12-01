@@ -281,17 +281,18 @@ export const DATA = {
     {
       title: "n8n Clone",
       href: "https://github.com/samchinmaya/n8n",
-      dates: "In progress · Oct 2026",
+      dates: "Oct 2026 · v0.1.0",
       month: "2026-10",
       active: true,
       description:
-        "A workflow automation tool inspired by n8n, built from scratch in TypeScript. Users chain nodes like HTTP Request and Set into a workflow and run it by hand, from a webhook or on a cron schedule. The backend API is nearly done; the visual editor is next.\n\n" +
+        "A workflow automation tool inspired by n8n, built from scratch in TypeScript. Users chain nodes like HTTP Request and Set into a workflow and run it by hand, from a webhook or on a cron schedule. The backend API is released as v0.1.0; the visual editor is next.\n\n" +
         "- **Engine:** PostgreSQL schema with Drizzle ORM (users, workflows, credentials, executions), ArkType types, and a runner that finds the trigger, follows the edges and passes each node's output to the next (Manual Trigger, Schedule Trigger, HTTP Request and Set nodes). It stops a run if the workflow loops back on itself\n" +
-        "- **API:** Elysia REST API with Swagger docs to create, list, get, update and run workflows. Every run is saved as an execution: running, then completed with its output or failed with the error\n" +
-        "- **Triggers:** a POST to an active workflow's webhook URL runs it with the request body as input, and cron schedules run workflows automatically\n" +
+        "- **API:** Elysia REST API with Swagger docs to create, list, get, update and run workflows. Every run is saved as an execution: running, then completed with its output or failed with the error. Runs cut off by a server restart are marked as failed on startup\n" +
+        "- **Triggers:** a POST to an active workflow's webhook URL runs it with the request body passed through the trigger to the next node, and cron schedules run workflows automatically\n" +
         "- **Auth:** better-auth email/password sign-up, login and cookie sessions, with an Elysia plugin that protects routes; every workflow and execution route only returns the logged-in user's own data\n" +
-        "- **Hardening:** a global error handler gives every error the same JSON shape and hides internal errors, and new workflows are checked before saving (known node types, exactly one trigger, valid cron, valid edges)\n" +
-        "- **Next:** validation on updates, React Flow editor, encrypted credentials, deploy with Docker on AWS EC2, Caddy and GitHub Actions",
+        "- **Hardening:** a global error handler gives every error the same JSON shape and hides internal errors, and workflows are checked on create and on edit (known node types, exactly one trigger, valid cron, valid edges)\n" +
+        "- **Monorepo and tests:** Turborepo with Bun workspaces, the API in `apps/server` and shared workflow types in `packages/types`; unit tests for the engine and validator run after the type check with `turbo run test`\n" +
+        "- **Next:** React Flow editor, If node and branching, encrypted credentials, deploy with Docker on AWS EC2, Caddy and GitHub Actions",
       technologies: [
         "TypeScript",
         "Bun",
@@ -301,11 +302,17 @@ export const DATA = {
         "ArkType",
         "better-auth",
         "Swagger",
+        "Turborepo",
       ],
       links: [
         {
           type: "Source",
           href: "https://github.com/samchinmaya/n8n",
+          icon: <Icons.github className="size-3" />,
+        },
+        {
+          type: "Release",
+          href: "https://github.com/samchinmaya/n8n/releases/tag/v0.1.0",
           icon: <Icons.github className="size-3" />,
         },
       ],
