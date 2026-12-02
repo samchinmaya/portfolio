@@ -1,6 +1,22 @@
 {
   "prs": [
     {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4373,
+      "title": "WEB-1543: Use Fineract's permission codes for Provisioning Entries",
+      "url": "https://github.com/openMF/web-app/pull/4373",
+      "mergedAt": "2026-12-01T16:38:36Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4372,
+      "title": "WEB-1542: Use Fineract's permission codes for the Organization menu and Centers bulk import",
+      "url": "https://github.com/openMF/web-app/pull/4372",
+      "mergedAt": "2026-12-01T16:09:20Z"
+    },
+    {
       "org": "apache",
       "repo": "apache/fineract",
       "number": 6888,
