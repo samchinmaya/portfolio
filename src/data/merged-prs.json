@@ -1,6 +1,22 @@
 {
   "prs": [
     {
+      "org": "apache",
+      "repo": "apache/fineract",
+      "number": 7104,
+      "title": "FINERACT-3349: Restore the ?fields= examples in the group, center and collateral API descriptions",
+      "url": "https://github.com/apache/fineract/pull/7104",
+      "mergedAt": "2026-12-02T20:42:44Z"
+    },
+    {
+      "org": "apache",
+      "repo": "apache/fineract",
+      "number": 6987,
+      "title": "FINERACT-3213: Keep the payment type fields an update leaves out",
+      "url": "https://github.com/apache/fineract/pull/6987",
+      "mergedAt": "2026-12-02T17:10:21Z"
+    },
+    {
       "org": "openMF",
       "repo": "openMF/web-app",
       "number": 4373,
