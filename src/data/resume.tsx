@@ -216,6 +216,30 @@ export const DATA = {
   ],
   projects: [
     {
+      title: "Project Research Report",
+      href: "https://github.com/samchinmaya/project-research-report",
+      dates: "Dec 2026",
+      month: "2026-12",
+      active: true,
+      description:
+        "An open-source Claude Code skill that writes a paper-style research report about any software project from its real code, tests and git history, and saves the PDF in the project's own docs/ folder. It packages the workflow I used for the research report on my n8n clone.\n\n" +
+        "- **Research:** reads the README, manifests, schema, entry point and core logic, and runs the project's own type check and tests so every number in the report comes from a real run\n" +
+        "- **Report:** abstract, system design, implementation with captioned code listings, verification results, limitations and references, in an A4 paper layout\n" +
+        "- **Safety:** shows only variable names from `.env` files, never values, and keeps the PDF out of git through `.git/info/exclude` unless asked to commit it\n" +
+        "- **Rendering:** a shell script prints the HTML to PDF with headless Chrome, Chromium, Edge or Brave on macOS, Linux and Windows\n" +
+        "- **Distribution:** packaged as a Claude Code plugin with a marketplace manifest, so anyone installs it with two `/plugin` commands",
+      technologies: ["Claude Code", "Agent Skills", "Bash", "HTML", "CSS", "Headless Chrome"],
+      links: [
+        {
+          type: "Source",
+          href: "https://github.com/samchinmaya/project-research-report",
+          icon: <Icons.github className="size-3" />,
+        },
+      ],
+      image: "",
+      video: "",
+    },
+    {
       title: "комп (komp)",
       href: "https://samchinmaya.github.io/komp",
       dates: "Nov 2026",
