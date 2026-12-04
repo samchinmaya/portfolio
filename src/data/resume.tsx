@@ -55,7 +55,7 @@ export const DATA = {
   description:
     "Backend developer building toward quantitative development through C++, probability, and systems engineering. Currently building an n8n clone in TypeScript.",
   summary:
-    "I build backend systems and I am working toward quantitative development through C++, probability, algorithms, and careful systems engineering. I learn by rebuilding real products from scratch, which has taught me authentication, data modelling, file uploads, and API design. Right now I am building an [n8n clone](https://github.com/samchinmaya/n8n) with Bun, Elysia, PostgreSQL, and Drizzle ORM, and I recently shipped [комп](https://samchinmaya.github.io/komp), a Rust CLI and MCP server that shrinks logs before Claude reads them. I also contribute to open source: I have had {{mergedPRs}} pull requests merged into [Mifos X](https://github.com/openMF/web-app), its new [React app](https://github.com/openMF/mifos-x-web-app-react), its [AI self-service server](https://github.com/openMF/mcp-mifosx-self-service) and [self-service plugin](https://github.com/openMF/selfservice-plugin), and [Apache Fineract](https://github.com/apache/fineract), the open-source core banking stack. I am looking for opportunities to learn from and contribute to a team.",
+    "I build backend systems and I am working toward quantitative development through C++, probability, algorithms, and careful systems engineering. I learn by rebuilding real products from scratch, which has taught me authentication, data modelling, file uploads, and API design. Right now I am building an [n8n clone](https://github.com/samchinmaya/n8n) with Bun, Elysia, PostgreSQL, and Drizzle ORM, and I recently shipped [комп](https://samchinmaya.github.io/komp), a Rust CLI and MCP server that shrinks logs before Claude reads them. I also contribute to open source: I have had {{mergedPRs}} pull requests merged into [Mifos X](https://github.com/openMF/web-app), its new [React app](https://github.com/openMF/mifos-x-web-app-react), its [AI self-service server](https://github.com/openMF/mcp-mifosx-self-service) and [self-service plugin](https://github.com/openMF/selfservice-plugin), [Apache Fineract](https://github.com/apache/fineract), the open-source core banking stack, and [Paradev](https://github.com/ParadevAI/Paradev), a desktop app for running coding agents in parallel. I am looking for opportunities to learn from and contribute to a team.",
   // Dated work shown on the year dial. Merged pull request counts are added per month.
   yearEvents: {
     "2026-02": [
@@ -203,6 +203,15 @@ export const DATA = {
       summary:
         "Java back end behind Mifos X, an Apache Software Foundation project. Fixed collection sheet repayments that were silently not saved, withdrawal fees and interest accruals not reversing when a savings transaction is undone, share product updates that dropped the issued shares or could not add charges, recurring deposit updates that lost the deposit frequency, recovery totals lagging a payment behind, attendance for center meetings, webhook creation, client collateral listing, client API responses, and a loan product external ID change that wiped the product's accounting mappings. Also converted the group, center, collateral and fund APIs to return typed objects. Seven of these fixes ship in the Apache Fineract 1.16.0 release.",
       technologies: ["Java", "Spring Boot", "PostgreSQL"],
+    },
+    {
+      title: "Paradev",
+      repo: "ParadevAI/Paradev",
+      org: "ParadevAI",
+      href: "https://github.com/ParadevAI/Paradev/pulls?q=is%3Apr+author%3Asamchinmaya+is%3Amerged",
+      summary:
+        "Electron desktop app for running Claude Code, Codex and other coding agents side by side. Made page links respect the \"Open in new tab\" setting, showed each chat's generated title instead of the agent's name, and stopped long words in agent question cards from overflowing the card.",
+      technologies: ["TypeScript", "React", "Electron", "Bun"],
     },
   ],
   projects: [
