@@ -3,6 +3,38 @@
     {
       "org": "apache",
       "repo": "apache/fineract",
+      "number": 6988,
+      "title": "FINERACT-3214: Keep what a provisioning criteria update leaves out",
+      "url": "https://github.com/apache/fineract/pull/6988",
+      "mergedAt": "2026-12-03T21:22:17Z"
+    },
+    {
+      "org": "ParadevAI",
+      "repo": "ParadevAI/Paradev",
+      "number": 10082,
+      "title": "fix(desktop): open page links in a new tab when \"Open in new tab\" is set",
+      "url": "https://github.com/ParadevAI/Paradev/pull/10082",
+      "mergedAt": "2026-12-03T09:43:36Z"
+    },
+    {
+      "org": "ParadevAI",
+      "repo": "ParadevAI/Paradev",
+      "number": 10215,
+      "title": "fix(desktop): show a chat's generated title instead of the agent label",
+      "url": "https://github.com/ParadevAI/Paradev/pull/10215",
+      "mergedAt": "2026-12-03T09:31:22Z"
+    },
+    {
+      "org": "ParadevAI",
+      "repo": "ParadevAI/Paradev",
+      "number": 10361,
+      "title": "fix(desktop): wrap long words in agent question cards",
+      "url": "https://github.com/ParadevAI/Paradev/pull/10361",
+      "mergedAt": "2026-12-03T08:57:38Z"
+    },
+    {
+      "org": "apache",
+      "repo": "apache/fineract",
       "number": 7104,
       "title": "FINERACT-3349: Restore the ?fields= examples in the group, center and collateral API descriptions",
       "url": "https://github.com/apache/fineract/pull/7104",
