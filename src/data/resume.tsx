@@ -74,9 +74,15 @@ export const DATA = {
   // Reviews and review comments on other contributors' pull requests.
   codeReviews: [
     {
+      pullRequest: "Mifos web-app #4407",
+      href: "https://github.com/openMF/web-app/pull/4407#issuecomment-7443883335",
+      status: "Open",
+      summary: "Found a whitespace case the pipe and its component handled differently. The author fixed it, and I confirmed the new test fails on the old code.",
+    },
+    {
       pullRequest: "Apache Fineract #6936",
       href: "https://github.com/apache/fineract/pull/6936#issuecomment-6902298534",
-      status: "Open",
+      status: "Merged",
       summary: "Suggested the shared ObjectMapper. The author adopted it, and a maintainer credited the comment.",
     },
     {
