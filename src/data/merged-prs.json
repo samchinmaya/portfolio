@@ -3,6 +3,14 @@
     {
       "org": "apache",
       "repo": "apache/fineract",
+      "number": 7177,
+      "title": "FINERACT-3328: Prorate the early-termination interest without rounding the daily rate",
+      "url": "https://github.com/apache/fineract/pull/7177",
+      "mergedAt": "2026-12-06T17:04:09Z"
+    },
+    {
+      "org": "apache",
+      "repo": "apache/fineract",
       "number": 7102,
       "title": "FINERACT-3313: Refuse to undo a savings transaction that is already reversed",
       "url": "https://github.com/apache/fineract/pull/7102",
