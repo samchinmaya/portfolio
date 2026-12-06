@@ -3,6 +3,22 @@
     {
       "org": "apache",
       "repo": "apache/fineract",
+      "number": 7102,
+      "title": "FINERACT-3313: Refuse to undo a savings transaction that is already reversed",
+      "url": "https://github.com/apache/fineract/pull/7102",
+      "mergedAt": "2026-12-06T01:23:58Z"
+    },
+    {
+      "org": "apache",
+      "repo": "apache/fineract",
+      "number": 7096,
+      "title": "FINERACT-3312: Check the overdraft limit on the date of each withdrawal",
+      "url": "https://github.com/apache/fineract/pull/7096",
+      "mergedAt": "2026-12-06T01:14:37Z"
+    },
+    {
+      "org": "apache",
+      "repo": "apache/fineract",
       "number": 6988,
       "title": "FINERACT-3214: Keep what a provisioning criteria update leaves out",
       "url": "https://github.com/apache/fineract/pull/6988",
