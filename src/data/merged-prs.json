@@ -1,6 +1,22 @@
 {
   "prs": [
     {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4186,
+      "title": "WEB-1370: Start loan action forms on the business date instead of the computer date",
+      "url": "https://github.com/openMF/web-app/pull/4186",
+      "mergedAt": "2026-12-06T22:41:08Z"
+    },
+    {
+      "org": "apache",
+      "repo": "apache/fineract",
+      "number": 6955,
+      "title": "FINERACT-2971: Foreclose progressive loans by accelerating the maturity",
+      "url": "https://github.com/apache/fineract/pull/6955",
+      "mergedAt": "2026-12-06T20:10:55Z"
+    },
+    {
       "org": "apache",
       "repo": "apache/fineract",
       "number": 7177,
