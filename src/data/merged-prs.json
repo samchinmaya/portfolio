@@ -3,6 +3,14 @@
     {
       "org": "openMF",
       "repo": "openMF/web-app",
+      "number": 4435,
+      "title": "WEB-1592: Use Fineract's permission codes for the Reschedule Loan checker queue",
+      "url": "https://github.com/openMF/web-app/pull/4435",
+      "mergedAt": "2026-12-09T03:10:42Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
       "number": 4186,
       "title": "WEB-1370: Start loan action forms on the business date instead of the computer date",
       "url": "https://github.com/openMF/web-app/pull/4186",
