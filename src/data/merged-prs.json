@@ -3,6 +3,38 @@
     {
       "org": "openMF",
       "repo": "openMF/web-app",
+      "number": 4472,
+      "title": "WEB-1605: Use Fineract's permission codes for savings Block/Unblock and recurring deposit Add Charge",
+      "url": "https://github.com/openMF/web-app/pull/4472",
+      "mergedAt": "2026-12-11T18:26:07Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4452,
+      "title": "WEB-1595: Submit SMS campaigns on the business date",
+      "url": "https://github.com/openMF/web-app/pull/4452",
+      "mergedAt": "2026-12-11T17:04:56Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4437,
+      "title": "WEB-1594: Send the business date from Council Approval and bulk Loan Disbursal",
+      "url": "https://github.com/openMF/web-app/pull/4437",
+      "mergedAt": "2026-12-11T10:02:13Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4436,
+      "title": "WEB-1593: Check UNDO_ACCOUNTTRANSFER for the undo transfer action",
+      "url": "https://github.com/openMF/web-app/pull/4436",
+      "mergedAt": "2026-12-11T09:37:41Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
       "number": 4435,
       "title": "WEB-1592: Use Fineract's permission codes for the Reschedule Loan checker queue",
       "url": "https://github.com/openMF/web-app/pull/4435",
