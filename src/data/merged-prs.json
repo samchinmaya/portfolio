@@ -3,6 +3,22 @@
     {
       "org": "openMF",
       "repo": "openMF/web-app",
+      "number": 4484,
+      "title": "WEB-1605: Use Fineract's permission codes for the Navigation page",
+      "url": "https://github.com/openMF/web-app/pull/4484",
+      "mergedAt": "2026-12-13T04:07:52Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4485,
+      "title": "WEB-1605: Use Fineract's permission codes for loan transaction actions",
+      "url": "https://github.com/openMF/web-app/pull/4485",
+      "mergedAt": "2026-12-13T04:07:01Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
       "number": 4472,
       "title": "WEB-1605: Use Fineract's permission codes for savings Block/Unblock and recurring deposit Add Charge",
       "url": "https://github.com/openMF/web-app/pull/4472",
