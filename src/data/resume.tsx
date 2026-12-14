@@ -74,6 +74,12 @@ export const DATA = {
   // Reviews and review comments on other contributors' pull requests.
   codeReviews: [
     {
+      pullRequest: "Apache Fineract #7374",
+      href: "https://github.com/apache/fineract/pull/7374#issuecomment-7693277132",
+      status: "Open",
+      summary: "Showed that a new permission check could never fail, because the shared authorization rules already block the endpoint. A maintainer agreed and pointed the PR at the ticket's real scope.",
+    },
+    {
       pullRequest: "Mifos web-app #4407",
       href: "https://github.com/openMF/web-app/pull/4407#issuecomment-7443883335",
       status: "Open",
@@ -171,7 +177,7 @@ export const DATA = {
       org: "openMF",
       href: "https://github.com/openMF/web-app/pulls?q=is%3Apr+author%3Asamchinmaya+is%3Amerged",
       summary:
-        "Angular front end of Mifos X, an open-source core banking platform for microfinance. Fixed repayments not being recorded from the collection sheet, fixed deposits activating without debiting the linked savings account, group loan (GLIM) and group savings (GSIM) applications creating broken or duplicate accounts, loan product edits that silently changed how installments are rounded, standing instructions that could not be deleted, savings charges that could not be paid, loan charge-offs and recurring deposit premature closures that always failed, forms starting on the computer date instead of the business date, Buy Now Pay Later and credit card EMI loan products that the guided wizard could not create, a share account Delete action that always failed, charges deleted when editing a savings application, duplicate loans and savings accounts on double-click, and dates breaking in Safari.",
+        "Angular front end of Mifos X, an open-source core banking platform for microfinance. Fixed repayments not being recorded from the collection sheet, fixed deposits activating without debiting the linked savings account, group loan (GLIM) and group savings (GSIM) applications creating broken or duplicate accounts, loan product edits that silently changed how installments are rounded, standing instructions that could not be deleted, savings charges that could not be paid, loan charge-offs and recurring deposit premature closures that always failed, forms starting on the computer date instead of the business date, Buy Now Pay Later and credit card EMI loan products that the guided wizard could not create, a share account Delete action that always failed, charges deleted when editing a savings application, duplicate loans and savings accounts on double-click, and dates breaking in Safari. Also found buttons and menu entries that only administrators could see because the app checked permission codes Fineract doesn't have, and switched the navigation page, loan transaction actions, savings Block/Unblock, recurring deposit charges, the Reschedule Loan checker queue and undo transfer to Fineract's real codes.",
       technologies: ["Angular", "TypeScript", "RxJS"],
     },
     {
