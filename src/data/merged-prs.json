@@ -3,6 +3,46 @@
     {
       "org": "openMF",
       "repo": "openMF/web-app",
+      "number": 4471,
+      "title": "WEB-1614: Return today from settingsService.businessDate when the business date is disabled",
+      "url": "https://github.com/openMF/web-app/pull/4471",
+      "mergedAt": "2026-12-15T14:12:37Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4508,
+      "title": "WEB-1605: Use Fineract's permission codes for teller cashier actions",
+      "url": "https://github.com/openMF/web-app/pull/4508",
+      "mergedAt": "2026-12-15T12:50:39Z"
+    },
+    {
+      "org": "apache",
+      "repo": "apache/fineract",
+      "number": 7365,
+      "title": "FINERACT-3551: Use QueryDSL to check whether a provisioning category is in use",
+      "url": "https://github.com/apache/fineract/pull/7365",
+      "mergedAt": "2026-12-15T09:51:19Z"
+    },
+    {
+      "org": "apache",
+      "repo": "apache/fineract",
+      "number": 7367,
+      "title": "FINERACT-3553: Use QueryDSL to retrieve the definitions of a provisioning criteria",
+      "url": "https://github.com/apache/fineract/pull/7367",
+      "mergedAt": "2026-12-15T09:49:11Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/mifos-x-web-app-react",
+      "number": 370,
+      "title": "MXWAR-441: Edit a savings product",
+      "url": "https://github.com/openMF/mifos-x-web-app-react/pull/370",
+      "mergedAt": "2026-12-14T19:30:00Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/web-app",
       "number": 4484,
       "title": "WEB-1605: Use Fineract's permission codes for the Navigation page",
       "url": "https://github.com/openMF/web-app/pull/4484",
