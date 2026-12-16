@@ -1,6 +1,14 @@
 {
   "prs": [
     {
+      "org": "apache",
+      "repo": "apache/fineract",
+      "number": 7366,
+      "title": "FINERACT-3552: Use QueryDSL to retrieve all provisioning criteria",
+      "url": "https://github.com/apache/fineract/pull/7366",
+      "mergedAt": "2026-12-15T19:17:39Z"
+    },
+    {
       "org": "openMF",
       "repo": "openMF/web-app",
       "number": 4471,
