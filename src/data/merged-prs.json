@@ -3,6 +3,14 @@
     {
       "org": "apache",
       "repo": "apache/fineract",
+      "number": 7231,
+      "title": "FINERACT-3074: Use QueryDSL to get the external event configurations of a tenant",
+      "url": "https://github.com/apache/fineract/pull/7231",
+      "mergedAt": "2026-12-17T04:47:46Z"
+    },
+    {
+      "org": "apache",
+      "repo": "apache/fineract",
       "number": 7366,
       "title": "FINERACT-3552: Use QueryDSL to retrieve all provisioning criteria",
       "url": "https://github.com/apache/fineract/pull/7366",
