@@ -1,6 +1,14 @@
 {
   "prs": [
     {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4577,
+      "title": "WEB-1605: Use Fineract's permission codes for share accounts and dividends",
+      "url": "https://github.com/openMF/web-app/pull/4577",
+      "mergedAt": "2026-12-18T21:59:54Z"
+    },
+    {
       "org": "apache",
       "repo": "apache/fineract",
       "number": 7231,
