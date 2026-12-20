@@ -2,6 +2,22 @@
   "prs": [
     {
       "org": "openMF",
+      "repo": "openMF/mifos-x-web-app-react",
+      "number": 380,
+      "title": "MXWAR-443: Edit a recurring deposit product",
+      "url": "https://github.com/openMF/mifos-x-web-app-react/pull/380",
+      "mergedAt": "2026-12-20T12:54:34Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/mifos-x-web-app-react",
+      "number": 384,
+      "title": "MXWAR-444: Edit a share product",
+      "url": "https://github.com/openMF/mifos-x-web-app-react/pull/384",
+      "mergedAt": "2026-12-20T12:34:51Z"
+    },
+    {
+      "org": "openMF",
       "repo": "openMF/web-app",
       "number": 4577,
       "title": "WEB-1605: Use Fineract's permission codes for share accounts and dividends",
