@@ -2,6 +2,22 @@
   "prs": [
     {
       "org": "openMF",
+      "repo": "openMF/selfservice-plugin",
+      "number": 348,
+      "title": "MX-789: Leave the accounts of an unlinked client out of the pocket",
+      "url": "https://github.com/openMF/selfservice-plugin/pull/348",
+      "mergedAt": "2026-12-20T21:29:31Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/selfservice-plugin",
+      "number": 349,
+      "title": "MX-790: Refuse a payment link for a savings account that is not active",
+      "url": "https://github.com/openMF/selfservice-plugin/pull/349",
+      "mergedAt": "2026-12-20T21:22:11Z"
+    },
+    {
+      "org": "openMF",
       "repo": "openMF/mifos-x-web-app-react",
       "number": 380,
       "title": "MXWAR-443: Edit a recurring deposit product",
