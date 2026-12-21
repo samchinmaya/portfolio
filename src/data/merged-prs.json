@@ -2,6 +2,30 @@
   "prs": [
     {
       "org": "openMF",
+      "repo": "openMF/mifos-reporting-plugin",
+      "number": 570,
+      "title": "MX-730: Use Active_Loans_Details and its parameters in the developer curl example",
+      "url": "https://github.com/openMF/mifos-reporting-plugin/pull/570",
+      "mergedAt": "2026-12-20T21:55:57Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/mifos-reporting-plugin",
+      "number": 569,
+      "title": "MX-731: Register Integration_Test_Report only when the tests run",
+      "url": "https://github.com/openMF/mifos-reporting-plugin/pull/569",
+      "mergedAt": "2026-12-20T21:54:59Z"
+    },
+    {
+      "org": "openMF",
+      "repo": "openMF/mifos-reporting-plugin",
+      "number": 568,
+      "title": "MX-732: Use MIFOS_BIRT_REPORTS_PATH unless a tenant sets reports_dir",
+      "url": "https://github.com/openMF/mifos-reporting-plugin/pull/568",
+      "mergedAt": "2026-12-20T21:54:00Z"
+    },
+    {
+      "org": "openMF",
       "repo": "openMF/selfservice-plugin",
       "number": 348,
       "title": "MX-789: Leave the accounts of an unlinked client out of the pocket",
