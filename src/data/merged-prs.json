@@ -2,6 +2,22 @@
   "prs": [
     {
       "org": "openMF",
+      "repo": "openMF/mifos-x-web-app-react",
+      "number": 375,
+      "title": "MXWAR-442: Edit a fixed deposit product",
+      "url": "https://github.com/openMF/mifos-x-web-app-react/pull/375",
+      "mergedAt": "2026-12-24T17:26:24Z"
+    },
+    {
+      "org": "apache",
+      "repo": "apache/fineract",
+      "number": 7240,
+      "title": "FINERACT-3417: Accrue only the processed account in the Savings COB accrual step",
+      "url": "https://github.com/apache/fineract/pull/7240",
+      "mergedAt": "2026-12-24T10:30:09Z"
+    },
+    {
+      "org": "openMF",
       "repo": "openMF/mifos-reporting-plugin",
       "number": 570,
       "title": "MX-730: Use Active_Loans_Details and its parameters in the developer curl example",
