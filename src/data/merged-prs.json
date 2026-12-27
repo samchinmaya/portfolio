@@ -2,6 +2,14 @@
   "prs": [
     {
       "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4813,
+      "title": "WEB-1817: Keep individual collection payments on the loaded date",
+      "url": "https://github.com/openMF/web-app/pull/4813",
+      "mergedAt": "2026-12-27T17:57:59Z"
+    },
+    {
+      "org": "openMF",
       "repo": "openMF/mifos-x-web-app-react",
       "number": 375,
       "title": "MXWAR-442: Edit a fixed deposit product",
