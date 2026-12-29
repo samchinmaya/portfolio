@@ -1,6 +1,14 @@
 {
   "prs": [
     {
+      "org": "apache",
+      "repo": "apache/fineract",
+      "number": 7301,
+      "title": "FINERACT-3450: Refuse an explicit null loanProducts or definitions on a provisioning criteria update",
+      "url": "https://github.com/apache/fineract/pull/7301",
+      "mergedAt": "2026-12-29T22:26:36Z"
+    },
+    {
       "org": "openMF",
       "repo": "openMF/web-app",
       "number": 4813,
