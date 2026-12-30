@@ -3,6 +3,14 @@
     {
       "org": "apache",
       "repo": "apache/fineract",
+      "number": 7371,
+      "title": "FINERACT-3575: Skip unsaved charts, slabs and incentives when looking them up by id",
+      "url": "https://github.com/apache/fineract/pull/7371",
+      "mergedAt": "2026-12-30T13:09:32Z"
+    },
+    {
+      "org": "apache",
+      "repo": "apache/fineract",
       "number": 7301,
       "title": "FINERACT-3450: Refuse an explicit null loanProducts or definitions on a provisioning criteria update",
       "url": "https://github.com/apache/fineract/pull/7301",
