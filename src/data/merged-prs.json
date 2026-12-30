@@ -1,6 +1,14 @@
 {
   "prs": [
     {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 4972,
+      "title": "WEB-2087: Keep the manual deposit schedule when the meeting option is unticked",
+      "url": "https://github.com/openMF/web-app/pull/4972",
+      "mergedAt": "2026-12-30T21:14:13Z"
+    },
+    {
       "org": "apache",
       "repo": "apache/fineract",
       "number": 7371,
