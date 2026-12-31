@@ -1,6 +1,14 @@
 {
   "prs": [
     {
+      "org": "apache",
+      "repo": "apache/fineract",
+      "number": 7488,
+      "title": "FINERACT-3439: Accrue the interest of a foreclosed cumulative loan once",
+      "url": "https://github.com/apache/fineract/pull/7488",
+      "mergedAt": "2026-12-31T11:55:18Z"
+    },
+    {
       "org": "openMF",
       "repo": "openMF/web-app",
       "number": 4972,
