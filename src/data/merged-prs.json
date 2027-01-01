@@ -1,6 +1,14 @@
 {
   "prs": [
     {
+      "org": "openMF",
+      "repo": "openMF/web-app",
+      "number": 5051,
+      "title": "WEB-2145: Verify the current phone number before an interbank transfer",
+      "url": "https://github.com/openMF/web-app/pull/5051",
+      "mergedAt": "2027-01-01T13:50:05Z"
+    },
+    {
       "org": "apache",
       "repo": "apache/fineract",
       "number": 7488,
